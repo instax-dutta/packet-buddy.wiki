@@ -1,5 +1,7 @@
 # PacketBuddy
 
+<img src="packet-buddy-logo.png" alt="PacketBuddy Logo" width="200">
+
 **Free, privacy-focused network usage and bandwidth tracking**
 
 ![Version](https://img.shields.io/badge/version-1.4.3-blue.svg)
@@ -29,15 +31,13 @@ PacketBuddy is a lightweight, privacy-focused application for monitoring your ne
 
 ## Screenshots
 
-> **Dashboard Showcase Coming Soon**
-> 
-> The interactive Chart.js dashboard provides:
-> - Real-time bandwidth graphs
-> - Daily, weekly, and monthly usage statistics
-> - Per-application network usage breakdown
-> - Customizable date ranges and filters
+![PacketBuddy Dashboard Showcase](dashboard-showcase.png)
 
-*Placeholder for dashboard screenshots*
+The interactive Chart.js dashboard provides:
+- Real-time bandwidth graphs
+- Daily, weekly, and monthly usage statistics
+- Per-application network usage breakdown
+- Customizable date ranges and filters
 
 ---
 
@@ -90,12 +90,15 @@ PacketBuddy is a lightweight, privacy-focused application for monitoring your ne
 
 ## Wiki Pages
 
-- [Installation Guide](Installation.md)
-- [Configuration](Configuration.md)
+- [Installation Guide](Installation-Guide.md)
+- [Configuration Guide](Configuration-Guide.md)
+- [CLI Reference](CLI-Reference.md)
 - [API Reference](API-Reference.md)
+- [Dashboard Guide](Dashboard-Guide.md)
+- [Architecture](Architecture.md)
 - [Troubleshooting](Troubleshooting.md)
 - [Changelog](Changelog.md)
-- [Contributing](Contributing.md)
+- [Development Guide](Development-Guide.md)
 
 ---
 
@@ -111,8 +114,8 @@ MIT License - Free for personal and commercial use
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/packetbuddy/packetbuddy/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/packetbuddy/packetbuddy/discussions)
+- **Issues**: [GitHub Issues](https://github.com/instax-dutta/packet-buddy/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/instax-dutta/packet-buddy/discussions)
 
 ---
 
