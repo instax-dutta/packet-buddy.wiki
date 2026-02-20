@@ -1,7 +1,7 @@
 # PacketBuddy
 
 <p align="center">
-  <img src="packet-buddy-logo.png" alt="PacketBuddy Logo" width="300">
+  <img src="packet-buddy-logo.png" alt="PacketBuddy Logo" width="500">
 </p>
 
 <p align="center">
