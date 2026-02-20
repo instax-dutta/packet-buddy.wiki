@@ -1,12 +1,18 @@
 # PacketBuddy
 
-<img src="packet-buddy-logo.png" alt="PacketBuddy Logo" width="200">
+<p align="center">
+  <img src="packet-buddy-logo.png" alt="PacketBuddy Logo" width="300">
+</p>
 
-**Free, privacy-focused network usage and bandwidth tracking**
+<p align="center">
+  <strong>Free, privacy-focused network usage and bandwidth tracking</strong>
+</p>
 
-![Version](https://img.shields.io/badge/version-1.4.3-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.4.3-blue.svg" alt="Version">
+  <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg" alt="Platform">
+</p>
 
 ---
 
@@ -31,7 +37,9 @@ PacketBuddy is a lightweight, privacy-focused application for monitoring your ne
 
 ## Screenshots
 
-![PacketBuddy Dashboard Showcase](dashboard-showcase.png)
+<p align="center">
+  <img src="dashboard-showcase.png" alt="PacketBuddy Dashboard Showcase" width="700">
+</p>
 
 The interactive Chart.js dashboard provides:
 - Real-time bandwidth graphs
@@ -119,4 +127,6 @@ MIT License - Free for personal and commercial use
 
 ---
 
-*Made with ❤️ for privacy-conscious users*
+<p align="center">
+  <i>Made with ❤️ for privacy-conscious users</i>
+</p>
